@@ -1,0 +1,15 @@
+bin/
+cmake-build-*/
+cmake_install.cmake
+CMakeFiles/
+CMakeCache.txt
+Makefile
+compile_commands.json
+*.o
+*.a
+*.so
+.vscode/
+.idea/
+.DS_Store
+.cache
+*.log
