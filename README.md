@@ -15,6 +15,7 @@ This tool validates SSCC-18 codes according to GS1 standards, checking:
 
 Requires CMake 3.10+ and a C++17 compatible compiler.
 
+Navigate to project root directory and run:
 ```bash
 cmake . && make
 ```
